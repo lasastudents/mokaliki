@@ -11,7 +11,7 @@ export function Footer() {
       <div className="blueprint">
         <div className="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo light />
+            <Logo className="h-10 w-auto" />
             <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-steel-400">{site.description}</p>
             <div className="mt-6 flex flex-wrap gap-2">
               {socials.map(([name, url]) => (

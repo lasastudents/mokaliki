@@ -9,7 +9,7 @@ local_backend: true
 media_folder: public/uploads
 public_folder: /uploads
 site_url: https://mokaliki.com
-logo_url: /icon.svg
+logo_url: /brand/mokaliki-mark.png
 
 collections:
   - name: settings

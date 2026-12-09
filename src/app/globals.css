@@ -17,9 +17,9 @@
   --color-steel-200: #d3d9e1;
   --color-paper: #f4f2ee;
   --color-paper-2: #ebe8e2;
-  --color-amber: #f26b1d;
-  --color-amber-600: #d9560c;
-  --color-amber-300: #ff9a5c;
+  --color-amber: #e96324;
+  --color-amber-600: #cc4f14;
+  --color-amber-300: #f2915c;
 
   --animate-marquee: marquee 40s linear infinite;
   @keyframes marquee {

@@ -37,7 +37,7 @@ export function Header() {
     >
       <div className="container-x flex h-[76px] items-center justify-between gap-6">
         <Link href="/" aria-label="Mokaliki home" className="relative z-10">
-          <Logo light />
+          <Logo priority />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">

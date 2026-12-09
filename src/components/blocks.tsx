@@ -226,7 +226,7 @@ export function EngineeringVisual({ label, variant = 0, className = "" }: { labe
             </>
           )}
         </g>
-        <g stroke="#f26b1d" strokeWidth="1.5" fill="none">
+        <g stroke="#e96324" strokeWidth="1.5" fill="none">
           <path d="M20 20h24M20 20v24M380 280h-24M380 280v-24" />
         </g>
       </svg>
