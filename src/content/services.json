@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "slug": "power-generation",
+      "title": "Power Generation & Generators",
+      "icon": "Zap",
+      "summary": "Supply, installation and maintenance of industrial and commercial generators from 10 kVA to 1,000 kVA.",
+      "description": "We size, supply and install diesel and gas generators for commercial, industrial and residential estates — open-frame or soundproof canopy — then keep them running with planned preventive maintenance and rapid breakdown response. Every installation includes load assessment, ATS integration and full commissioning.",
+      "features": [
+        "Site survey and load assessment",
+        "Generator supply from leading OEMs",
+        "ATS and synchronisation panels",
+        "Preventive maintenance contracts",
+        "Overhauls and emergency breakdown repair"
+      ]
+    },
+    {
+      "slug": "electrical-engineering",
+      "title": "Electrical Engineering & LV Switchgear",
+      "icon": "CircuitBoard",
+      "summary": "Design, supply and installation of LV panels, switchgear, distribution boards and protection systems.",
+      "description": "From distribution transformers to the final circuit, our engineers design and build safe, compliant electrical systems. We supply genuine protection devices, fabricate and install LV panels, and test and commission every system before handover.",
+      "features": [
+        "LV panel design and fabrication",
+        "Switchgear supply, installation and testing",
+        "Distribution transformers",
+        "Distribution boards, breakers and wiring",
+        "Earthing and lightning protection"
+      ]
+    },
+    {
+      "slug": "solar-hybrid",
+      "title": "Solar & Hybrid Energy Systems",
+      "icon": "Sun",
+      "summary": "Grid-tied, off-grid and hybrid solar with battery storage to cut diesel costs and downtime.",
+      "description": "We assess your energy profile and design solar and hybrid systems that reduce diesel dependency without compromising reliability. Systems from 5 kW to 500 kW+, with remote monitoring and scheduled maintenance.",
+      "features": [
+        "Energy assessment and system design",
+        "Panels, inverters and battery storage",
+        "Hybrid integration with existing generators",
+        "Remote performance monitoring",
+        "Retrofit and upgrade of existing systems"
+      ]
+    },
+    {
+      "slug": "mechanical-hvac",
+      "title": "Mechanical & HVAC Maintenance",
+      "icon": "Fan",
+      "summary": "Planned and reactive maintenance of pumps, compressors, chillers, AC systems and plant equipment.",
+      "description": "Our mechanical technicians maintain the rotating and thermal equipment your operation depends on. We build maintenance schedules around manufacturer guidance and your duty cycles to extend equipment life and avoid unplanned stops.",
+      "features": [
+        "HVAC and chiller servicing",
+        "Pumps, compressors and motors",
+        "Vibration and condition checks",
+        "Spare parts sourcing",
+        "Plant room maintenance"
+      ]
+    },
+    {
+      "slug": "fleet-maintenance",
+      "title": "Fleet & Vehicle Maintenance",
+      "icon": "Truck",
+      "summary": "On-site diagnosis, servicing and repair for corporate fleets and operational vehicles.",
+      "description": "Built on Mokaliki's verified mobile mechanic network, our fleet service keeps corporate and logistics vehicles on the road. Verified technicians come to your site, agree a fixed price before work starts and fit genuine parts only.",
+      "features": [
+        "Scheduled fleet servicing on-site",
+        "Engine, electrical and AC diagnosis",
+        "Brakes, transmission and suspension",
+        "Vehicle inspection and condition reports",
+        "Breakdown response and towing"
+      ]
+    },
+    {
+      "slug": "facility-maintenance",
+      "title": "Facility & Building Maintenance",
+      "icon": "Building2",
+      "summary": "Integrated maintenance contracts covering power, electrical, plumbing and building services.",
+      "description": "One contract, one point of accountability. We combine our engineering disciplines into planned facility maintenance programmes for offices, bank branches, hotels, hospitals and estates — with clear SLAs and monthly reporting.",
+      "features": [
+        "Planned preventive maintenance (PPM)",
+        "Service level agreements and reporting",
+        "Building electrical and plumbing works",
+        "Fire, safety and compliance checks",
+        "Multi-site contract management"
+      ]
+    },
+    {
+      "slug": "power-audits",
+      "title": "Power Audits & Engineering Assessments",
+      "icon": "Gauge",
+      "summary": "Load, energy-waste and safety-compliance audits with a written engineering report.",
+      "description": "Before you invest, know exactly what your site needs. Our engineers measure loads, identify waste and safety risks, and deliver a prioritised report with costed recommendations.",
+      "features": [
+        "Load profiling and measurement",
+        "Energy efficiency review",
+        "Electrical safety compliance",
+        "Costed upgrade recommendations",
+        "Independent equipment condition reports"
+      ]
+    }
+  ]
+}

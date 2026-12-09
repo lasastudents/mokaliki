@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "title": "LV Switchgear Installation",
+      "client": "Corporate headquarters",
+      "location": "Lagos",
+      "service": "Electrical Engineering",
+      "year": "2025",
+      "summary": "Design, supply, installation and commissioning of commercial LV switchgear and distribution panels for a multi-storey corporate office.",
+      "image": ""
+    },
+    {
+      "title": "Industrial Generator Supply & Install",
+      "client": "Commercial facility",
+      "location": "Abuja",
+      "service": "Power Generation",
+      "year": "2025",
+      "summary": "Soundproof generator supply with ATS integration, load balancing and a multi-year preventive maintenance contract.",
+      "image": ""
+    },
+    {
+      "title": "Branch Electrical & Protection Upgrade",
+      "client": "Commercial bank",
+      "location": "Lagos",
+      "service": "Electrical Engineering",
+      "year": "2024",
+      "summary": "New distribution boards and a complete protection system across a bank branch, delivered out of hours with zero banking-hall downtime.",
+      "image": ""
+    },
+    {
+      "title": "Solar Hybrid for Telecom Sites",
+      "client": "Telecoms operator",
+      "location": "Port Harcourt",
+      "service": "Solar & Hybrid",
+      "year": "2024",
+      "summary": "Hybrid solar and battery systems integrated with existing generators to cut diesel run-hours at remote sites.",
+      "image": ""
+    },
+    {
+      "title": "Estate Facility Maintenance Programme",
+      "client": "Residential estate developer",
+      "location": "Abuja",
+      "service": "Facility Maintenance",
+      "year": "2024",
+      "summary": "Planned preventive maintenance of central power, street lighting and pumping systems with monthly SLA reporting.",
+      "image": ""
+    },
+    {
+      "title": "Corporate Fleet Servicing",
+      "client": "Logistics company",
+      "location": "Lagos",
+      "service": "Fleet Maintenance",
+      "year": "2025",
+      "summary": "On-site scheduled servicing and inspection for an operational vehicle fleet, with fixed pricing and genuine parts.",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manufacturers": [
+    { "name": "Perkins", "note": "Diesel generator engines", "logo": "" },
+    { "name": "Cummins", "note": "Commercial & industrial generators", "logo": "" },
+    { "name": "John Deere", "note": "Heavy-duty power generation", "logo": "" },
+    { "name": "Kubota", "note": "Compact diesel engines", "logo": "" },
+    { "name": "ABB", "note": "Transformers & protection", "logo": "" },
+    { "name": "Schneider Electric", "note": "Distribution & automation", "logo": "" },
+    { "name": "Indelec", "note": "Lightning protection & earthing", "logo": "" }
+  ],
+  "clients": [
+    { "name": "Stanbic IBTC", "sector": "Banking", "logo": "" },
+    { "name": "Access Bank", "sector": "Banking", "logo": "" },
+    { "name": "FirstBank", "sector": "Banking", "logo": "" },
+    { "name": "GTBank", "sector": "Banking", "logo": "" },
+    { "name": "Polaris Bank", "sector": "Banking", "logo": "" },
+    { "name": "Airtel Nigeria", "sector": "Telecoms", "logo": "" },
+    { "name": "Briscoe Properties", "sector": "Real estate", "logo": "" }
+  ]
+}

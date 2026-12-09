@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "title": "Banking & Finance", "icon": "Landmark", "summary": "Uninterrupted power and protected electrical systems for branches, ATMs and data rooms." },
+    { "title": "Telecommunications", "icon": "RadioTower", "summary": "Generator, hybrid and solar solutions for base stations and switching centres." },
+    { "title": "Manufacturing & Industry", "icon": "Factory", "summary": "Heavy-duty power, LV switchgear and plant maintenance for continuous production." },
+    { "title": "Real Estate & Estates", "icon": "Building", "summary": "Central power, facility maintenance and solar for residential and commercial developments." },
+    { "title": "Government & Public Sector", "icon": "Shield", "summary": "Compliant, documented engineering for ministries, agencies and public buildings." },
+    { "title": "Hospitality & Healthcare", "icon": "HeartPulse", "summary": "Critical-power reliability for hotels and hospitals where downtime is not an option." },
+    { "title": "Logistics & Fleet Operators", "icon": "Truck", "summary": "On-site fleet servicing and breakdown response that keeps vehicles earning." },
+    { "title": "Oil, Gas & Energy", "icon": "Flame", "summary": "Power, electrical and mechanical support for energy-sector facilities." }
+  ]
+}

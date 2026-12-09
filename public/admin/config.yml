@@ -1,0 +1,166 @@
+# Decap CMS — simple, git-based content management.
+# Editors log in at /admin. Every save commits JSON to src/content/ and the site rebuilds automatically.
+# Local editing: run `npm run cms` alongside `npm run dev`, then open http://localhost:3000/admin
+backend:
+  name: git-gateway        # Netlify Identity. For GitHub login instead use: name: github, repo: owner/repo
+  branch: main
+local_backend: true
+
+media_folder: public/uploads
+public_folder: /uploads
+site_url: https://mokaliki.com
+logo_url: /icon.svg
+
+collections:
+  - name: settings
+    label: Site settings
+    files:
+      - name: site
+        label: Company, contact & homepage
+        file: src/content/site.json
+        fields:
+          - { name: name, label: Brand name, widget: string }
+          - { name: legalName, label: Legal name (footer ©), widget: string }
+          - { name: tagline, label: Tagline, widget: string }
+          - { name: description, label: SEO description, widget: text }
+          - { name: url, label: Website URL, widget: string }
+          - { name: phone, label: Phone (display), widget: string }
+          - { name: phoneHref, label: "Phone (international, e.g. +2348020614240)", widget: string }
+          - { name: whatsapp, label: "WhatsApp number (digits only, e.g. 2348020614240)", widget: string }
+          - { name: whatsappMessage, label: Default WhatsApp message, widget: text }
+          - { name: email, label: Email, widget: string }
+          - { name: address, label: Address, widget: string }
+          - { name: hours, label: Opening hours, widget: string }
+          - name: social
+            label: Social links
+            widget: object
+            fields:
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: x, label: X / Twitter, widget: string, required: false }
+              - { name: tiktok, label: TikTok, widget: string, required: false }
+              - { name: linkedin, label: LinkedIn, widget: string, required: false }
+          - name: associate
+            label: Associated company
+            widget: object
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: url, label: URL, widget: string }
+              - { name: summary, label: Summary, widget: text }
+          - name: hero
+            label: Homepage hero
+            widget: object
+            fields:
+              - { name: eyebrow, label: Eyebrow, widget: string }
+              - { name: title, label: "Headline (last two words are highlighted)", widget: string }
+              - { name: subtitle, label: Sub-headline, widget: text }
+          - name: stats
+            label: Key figures
+            widget: list
+            fields:
+              - { name: value, label: Number, widget: number }
+              - { name: suffix, label: "Suffix (+, /7…)", widget: string, required: false }
+              - { name: label, label: Label, widget: string }
+
+  - name: services
+    label: Services
+    files:
+      - name: services
+        label: Services
+        file: src/content/services.json
+        fields:
+          - name: items
+            label: Services
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: slug, label: "URL slug (lowercase-with-dashes)", widget: string }
+              - { name: title, label: Title, widget: string }
+              - name: icon
+                label: Icon
+                widget: select
+                options: [Zap, CircuitBoard, Sun, Fan, Truck, Building2, Gauge, Wrench, Factory, Shield, Flame]
+              - { name: summary, label: Short summary, widget: text }
+              - { name: description, label: Full description, widget: text }
+              - { name: features, label: Scope items, widget: list, field: { name: item, label: Item, widget: string } }
+
+  - name: projects
+    label: Projects
+    files:
+      - name: projects
+        label: Projects
+        file: src/content/projects.json
+        fields:
+          - name: items
+            label: Projects
+            widget: list
+            summary: "{{fields.title}} — {{fields.location}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: client, label: Client (or anonymised description), widget: string }
+              - { name: location, label: Location, widget: string }
+              - { name: service, label: Service category, widget: string }
+              - { name: year, label: Year, widget: string }
+              - { name: summary, label: Summary, widget: text }
+              - { name: image, label: Photo, widget: image, required: false }
+
+  - name: partners
+    label: Partners & clients
+    files:
+      - name: partners
+        label: Logos
+        file: src/content/partners.json
+        fields:
+          - name: manufacturers
+            label: Equipment manufacturers
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: note, label: Short description, widget: string }
+              - { name: logo, label: "Logo (SVG/PNG, transparent)", widget: image, required: false }
+          - name: clients
+            label: Corporate clients
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: sector, label: Sector, widget: string }
+              - { name: logo, label: "Logo (SVG/PNG, transparent)", widget: image, required: false }
+
+  - name: industries
+    label: Industries
+    files:
+      - name: industries
+        label: Industries
+        file: src/content/industries.json
+        fields:
+          - name: items
+            label: Industries
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - name: icon
+                label: Icon
+                widget: select
+                options: [Landmark, RadioTower, Factory, Building, Shield, HeartPulse, Truck, Flame, Zap, Wrench]
+              - { name: summary, label: Summary, widget: text }
+
+  - name: legal
+    label: Legal pages
+    files:
+      - name: legal
+        label: Privacy & Terms
+        file: src/content/legal.json
+        fields:
+          - { name: updated, label: Last updated, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+          - name: privacy
+            label: Privacy policy sections
+            widget: list
+            summary: "{{fields.heading}}"
+            fields: [{ name: heading, label: Heading, widget: string }, { name: body, label: Text, widget: text }]
+          - name: terms
+            label: Terms of use sections
+            widget: list
+            summary: "{{fields.heading}}"
+            fields: [{ name: heading, label: Heading, widget: string }, { name: body, label: Text, widget: text }]

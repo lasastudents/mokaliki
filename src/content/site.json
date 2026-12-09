@@ -1,0 +1,36 @@
+{
+  "name": "Mokaliki",
+  "legalName": "Mokaliki",
+  "tagline": "Integrated maintenance & engineering services",
+  "description": "Mokaliki delivers integrated maintenance and engineering services across Nigeria: power generation, electrical systems, solar, mechanical, fleet and facility maintenance — engineered, installed and kept running.",
+  "url": "https://mokaliki.com",
+  "phone": "+234 802 061 4240",
+  "phoneHref": "+2348020614240",
+  "whatsapp": "2348020614240",
+  "whatsappMessage": "Hello Mokaliki, I would like to discuss a maintenance or engineering requirement.",
+  "email": "hello@mokaliki.ng",
+  "address": "Lagos, Nigeria",
+  "hours": "Mon–Fri 8:00–17:00 · Sat 9:00–13:00 · 24/7 emergency line",
+  "social": {
+    "instagram": "https://instagram.com/mokaliki_",
+    "x": "https://x.com/mokaliki_",
+    "tiktok": "https://tiktok.com/@mokaliki_",
+    "linkedin": ""
+  },
+  "associate": {
+    "name": "Glopot Power",
+    "url": "https://glopot-power-solutions.com",
+    "summary": "Our associated power-engineering company, delivering generators, transformers, LV switchgear, solar hybrid systems and lightning protection since 2003."
+  },
+  "hero": {
+    "eyebrow": "Integrated maintenance & engineering · Nigeria",
+    "title": "Engineering that keeps Nigeria's critical assets running.",
+    "subtitle": "One accountable partner for power, electrical, mechanical, fleet and facility maintenance — from site survey and OEM supply to installation, commissioning and 24/7 support."
+  },
+  "stats": [
+    { "value": 20, "suffix": "+", "label": "Years of group engineering experience" },
+    { "value": 6, "suffix": "", "label": "Cities with branch coverage" },
+    { "value": 500, "suffix": "+", "label": "Projects delivered across the group" },
+    { "value": 24, "suffix": "/7", "label": "Emergency breakdown response" }
+  ]
+}

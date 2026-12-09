@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-01",
+  "privacy": [
+    { "heading": "Who we are", "body": "This website is operated by Mokaliki (\"we\", \"us\"), an integrated maintenance and engineering services company based in Lagos, Nigeria. We are committed to protecting your personal data in line with the Nigeria Data Protection Act 2023 (NDPA)." },
+    { "heading": "Information we collect", "body": "When you submit a quotation request or contact form, or message us on WhatsApp, we collect the details you provide: your name, company, email address, phone number, location and the details of your enquiry. We also collect limited technical data such as browser type and pages visited to keep the site secure and improve performance." },
+    { "heading": "How we use your information", "body": "We use your information only to respond to your enquiry, prepare quotations, deliver contracted services, and keep records required by law. We do not sell your personal data." },
+    { "heading": "Sharing", "body": "We may share information with our associated engineering company and trusted service providers (for example email and hosting providers) strictly to deliver the services you requested. Each is bound to keep your data confidential." },
+    { "heading": "Retention", "body": "We keep enquiry data for as long as needed to respond and for up to six years where it forms part of a contract or financial record." },
+    { "heading": "Your rights", "body": "You may request access to, correction of, or deletion of your personal data, and you may withdraw consent at any time, by emailing hello@mokaliki.ng. You may also lodge a complaint with the Nigeria Data Protection Commission." },
+    { "heading": "Cookies", "body": "This site uses only essential cookies required for it to function. If analytics are added, we will update this notice and request consent where required." },
+    { "heading": "Contact", "body": "Questions about this policy can be sent to hello@mokaliki.ng." }
+  ],
+  "terms": [
+    { "heading": "Use of this website", "body": "By using this website you agree to these terms. The content is provided for general information about our services and may change without notice." },
+    { "heading": "Quotations", "body": "Quotations requested through this website are estimates until confirmed in writing following a site survey. Prices, scope and timelines are governed by the signed service agreement or purchase order." },
+    { "heading": "Intellectual property", "body": "All content on this site, including text, graphics and layouts, belongs to Mokaliki unless otherwise stated. Manufacturer and client names and logos are the property of their respective owners and are shown to indicate equipment we supply or organisations we have worked with." },
+    { "heading": "Limitation of liability", "body": "We take care to keep this website accurate, but we do not accept liability for any loss arising from reliance on its content. Nothing in these terms limits liability that cannot be limited under Nigerian law." },
+    { "heading": "Third-party links", "body": "This site links to third-party websites, including WhatsApp and our associated company. We are not responsible for their content or practices." },
+    { "heading": "Governing law", "body": "These terms are governed by the laws of the Federal Republic of Nigeria, and the courts of Lagos State have jurisdiction over any dispute." }
+  ]
+}
