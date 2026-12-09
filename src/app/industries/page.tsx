@@ -21,7 +21,7 @@ export default function IndustriesPage() {
       />
       <section className="bg-paper py-24 sm:py-32">
         <div className="container-x">
-          <div className="grid gap-px bg-ink/10 md:grid-cols-2">
+          <div className="grid gap-px bg-ink/10 lg:grid-cols-2">
             {industries.map((ind, i) => (
               <Reveal key={ind.title} delay={(i % 2) * 0.08} className="h-full">
                 <article className="group flex h-full flex-col gap-5 bg-paper p-8 transition-colors duration-500 hover:bg-ink sm:flex-row sm:gap-6 sm:p-12">
