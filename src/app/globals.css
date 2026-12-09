@@ -37,7 +37,15 @@
     -webkit-font-smoothing: antialiased;
   }
   ::selection { background: var(--color-amber); color: white; }
-  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    /* Long words (e.g. "Telecommunications") hyphenate, or break as a last resort, instead of widening the page. */
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  p, li, dd, a { overflow-wrap: break-word; }
   :focus-visible { outline: 2px solid var(--color-amber); outline-offset: 3px; }
 }
 
